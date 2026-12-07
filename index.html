@@ -2827,6 +2827,7 @@ body {
         <h3 style="color: var(--tag-special); margin-top: 0;">更新日志</h3>
         <div style="color: #555; line-height: 1.6; font-size: 14px; font-family: 'Noto Serif SC', serif;">
             <p><b>(点击任意位置退出)</b><br></p>
+            <p><b>2026.12.07</b><br>•【1205】三亚场更新</p>
             <p><b>2026.11.22</b><br>• 新增【收官场】成就</p>
             <p><b>2026.11.08</b><br>• 新增【故乡场】成就</p>
             <p><b>2026.11.08</b><br>•【1107】贵阳场更新</p>
@@ -3695,6 +3696,7 @@ window.saveBoxImage = function(elementId, fileName) {
         "261018":"世界色彩在蔓延，\n光斑旋转、\n堆叠成明媚灿烂的每天，\n映照着我们的脸，\n舒展的喜悦。\n\n谢谢广州，下周临沂见~ ",
         "261024":"又见北方的秋~~\n风凉凉的，\n天蓝蓝的，\n车轮碾压过一地落叶，\n好像是世界成熟的交响\n——褪去余温的辉煌。\n\n谢谢临沂！秋天快乐，自在悠扬~😄 ",
         "261107":"走在街道忍不住深嗅，\n湿漉漉、凉津津的味道～\n包裹住初冬。\n万物依旧柔软，\n像大地的眼波荡漾。\n\n回家啦！谢谢贵阳！😄😄😄～～ ",
+        "261205":"沿着冬日的岛屿，\n走进更宜人的气候，\n直到温热的风将我们重新认领。\n\n谢谢三亚🎉永远昂扬的热带阳光！ "
 
     };
 // --- 修正后的顺序 ---
@@ -3770,7 +3772,7 @@ window.addEventListener('load', () => {
         { id: "261018", city: "广州" , time:"2026.10.18" , weather:"🌤️" , season:"autumn" , part : 1  , guest:"", personalPics:Array.from({length: 9}, (_, i) => `images/261018 ${i+1}.webp`),guestPics:[],songs:[ {n:"",t:"guest",l:""},{n:"",t:"guest",l:""},{n:"北极光",t:"request",l:""},{n:"我不难过",t:"request",l:""},{n:"清透",t:"surprise",l:""},{n:"下世纪见",t:"surprise",l:""},{n:"爱完不完",t:"surprise",l:""}] },
         { id: "261024", city: "临沂" , time:"2026.10.24" , weather:"☀️" , season:"autumn" , part : 1  , guest:"", personalPics:Array.from({length: 9}, (_, i) => `images/261024 ${i+1}.webp`),guestPics:[],songs:[ {n:"",t:"guest",l:""},{n:"",t:"guest",l:""},{n:"鱼",t:"request",l:""},{n:"拜拜",t:"request",l:""},{n:"Crush",t:"surprise",l:""},{n:"清透",t:"surprise",l:""},{n:"比如世界",t:"surprise",l:""}] },
         { id: "261107", city: "贵阳" , time:"2026.11.07" , weather:"🌧️" , season:"winter" , part : 1  , guest:"嘉宾：艾怡良🐶",isSpecial: "故乡场🏠", personalPics:Array.from({length: 9}, (_, i) => `images/261107 ${i+1}.webp`),guestPics:Array.from({length: 4}, (_, i) => `images/261107guest ${i+1}.webp`),songs:[ {n:"无所求必满载而归（feat艾怡良）",t:"guest",l:""},{n:"Forever Young",t:"guest",l:""},{n:"幻期颐",t:"request",l:""},{n:"思念是一种病",t:"request",l:""},{n:"Crush",t:"surprise",l:""},{n:"清透",t:"surprise",l:""},{n:"",t:"surprise",l:""}] },
-        { id: "SY1", city: "三亚", time: "2026.12.05", weather: "", season: "winter",part: 1, status: "unplayed", guest: "", personalPics: [], guestPics: [], songs: [{n:"",t:"guest",l:""},{n:"",t:"guest",l:""},{n:"",t:"request",l:""},{n:"",t:"request",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""}] },
+        { id: "261205", city: "三亚", time: "2026.12.05" , weather: "☀️", season: "winter", part : 1  , guest: "嘉宾：黄丽玲🐻", personalPics: Array.from({length: 9}, (_, i) => `images/261205 ${i+1}.webp`), guestPics:Array.from({length: 6}, (_, i) => `images/261205guest ${i+1}.webp`), songs: [{n:"易燃易爆炸（feat黄丽玲）",t:"guest",l:""},{n:"失恋无罪",t:"guest",l:""},{n:"命中梦中无形无法",t:"request",l:""},{n:"普通朋友",t:"request",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""}] },
         { id: "QZ1", city: "泉州", time: "2026.12.19", weather: "", season: "winter",part: 1, status: "unplayed", guest: "", personalPics: [], guestPics: [], songs: [{n:"",t:"guest",l:""},{n:"",t:"guest",l:""},{n:"",t:"request",l:""},{n:"",t:"request",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""}] },
         { id: "WX1", city: "无锡", time: "2026.12.31", weather: "", season: "winter",part: 1, status: "unplayed", guest: "",isSpecial: "跨年场🎆",  personalPics: [], guestPics: [], songs: [{n:"",t:"guest",l:""},{n:"",t:"guest",l:""},{n:"",t:"request",l:""},{n:"",t:"request",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""}] },
         { id: "SH1", city: "上海", time: "2027.01.12", weather: "", season: "winter",part: 1, status: "unplayed", guest: "", personalPics: [], guestPics: [], songs: [{n:"",t:"guest",l:""},{n:"",t:"guest",l:""},{n:"",t:"request",l:""},{n:"",t:"request",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""},{n:"",t:"surprise",l:""}] },
@@ -4260,7 +4262,7 @@ function renderMyGrain(container) {
         { name: "合肥", color: "#b37ff7" }, { name: "沈阳", color: "#95D189" },
         { name: "诸暨", color: "#D0DD19" }, { name: "郑州", color: "#7fc9ce" },
         { name: "广州", color: "#E93D9A" }, { name: "临沂", color: "#f7889c" },
-        { name: "贵阳", color: "#6CAA7F "}
+        { name: "贵阳", color: "#6CAA7F "}, { name: "三亚", color: "#f5a68f "},
         
     ];
     let lightstickHTML = cityData.map(city => {
